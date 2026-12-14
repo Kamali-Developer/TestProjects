@@ -1,0 +1,30 @@
+Hi, I'm a Java Full Stack Developer 👋
+
+About Me
+- Java Developer with 5 years of software development experience.
+- Experienced in Java, Spring Boot, Hibernate and REST API development.
+- Knowledge of Microservices architecture.
+- Experienced in SQL Server, MySQL and Oracle databases.
+- Interested in building scalable backend applications and full-stack solutions.
+
+Technical Skills
+Programming Language: Core Java
+J2EE Technologies: JSP, Servlets
+Frameworks: Spring Frameworks (Spring Boot, Security, Microservices, JPA, API & others)
+Databases: MS SQL Server, Oracle SQL, MySQL
+Web Services: RESTful Web Services
+Application Server: Apache Tomcat 9
+Web Technologies: HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap
+IDE Tools: Eclipse, VS Code
+Reporting Tools: iReport (Jasper Reports)
+SQL Tools: SQL Server Management Studio (SSMS), TOAD
+
+Projects
+- Employee Management System
+- Spring Boot REST API
+- Microservices Application
+and worked with various project 
+
+Connect With Me
+Email Address: kamalimca05@gmail.com
+
